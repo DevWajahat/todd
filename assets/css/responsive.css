@@ -1,0 +1,2545 @@
+.head-para {
+        font-size: 20px;
+        font-family: var(--ProductSans-Regular);
+        color: #0095a3;
+        line-height: 1.2;
+}
+.head-para strong {
+    font-weight: bolder;
+    font-size: 17px;
+}
+@media (max-width:1605px){
+    
+    .hos-desc-area {
+        margin: 0 50px;
+    }
+    .hero-banner {
+        padding: 65px 0;
+    }
+    /* .rpm-detail::before {
+        right: 0%;
+    } */
+    .com-details-2::before {
+        left: -10%;
+    }
+    .com-details::after {
+        content: '';
+        position: absolute;
+        right: 0;
+        top: 48%;
+        max-width: 460px;
+        background-image: url(../images/big-circle.png);
+        background-position: right;
+        width: 400px;
+        height: 400px;
+        background-repeat: no-repeat;
+        background-size: contain;
+        transform: translate(0%, -50%);
+    }
+    /*.become-client-bnner {*/
+    /*    padding: 70px 0;*/
+    /*}*/
+    .level-rpm::before {
+        left: -10%;
+    }
+}
+@media (max-width:1445px){
+    .integrat-area {
+        padding: 0 0 20px 0;
+    }
+    .level-rpm::before {
+        left: -20%;
+    }
+    .work-boxs {
+        width: 400px;
+    }
+
+    .com-details-2::before {
+        left: -17%;
+    }
+    .why-work-telemart-sec::before {
+
+        left: -260px;
+    }
+    .improve-title h3 {
+        font-size: 45px;
+
+    }
+
+    /* .rpm-detail::before {
+        right: -5%;
+    } */
+    .container{
+        max-width: 1320px;
+    }
+    .help-detail-area {
+        flex-wrap: nowrap;
+    }
+    .apply-detail-area {
+        margin: 50px 14px;
+    }
+}
+@media (max-width:1419px){
+    /* .hos-box-design-main {
+        width: 450px;
+        height: 450px;
+    } */
+    .insure-det-area {
+        margin-bottom: 60px;
+    }
+    img.insurr-clode {
+        height: 690px;
+    }
+    .hos-box-design p {
+        line-height: 35px;
+        padding: 0 100px;
+    }
+
+}
+@media (max-width:1370px){
+    .become-client-bnner {
+        padding: 110px 0px 16px;
+}
+    .thoughts-box-area {
+        position: relative;
+        transform: scale(0.8);
+        margin-top: -168px;
+    }
+    section.insure-sec {
+        margin-top: -180px;
+    }
+    .benefit-boxs {
+        width: 450px;
+    }
+    .hos-box-design-main {
+        /* width: 425px;
+        height: 425px; */
+        margin: 50px;
+    }
+    .hos-desc-area {
+        height: 1240px;
+    }
+    .hero-banner {
+        padding: 25px 0;
+    }
+    /* .rpm-detail::before {
+        right: -8%;
+    } */
+    .describe-web::before {
+        left: 10px;
+    }
+    .com-details {
+        padding: 20px 0;
+    }
+    .remote-area {
+        padding-top: 40px;
+        padding-bottom: 200px;
+    }
+    .slider-title h2 {
+        padding:8px 0 8px 0;
+    }
+    .slider-title p {
+        font-size: 17px;
+        line-height: 26px;
+    }
+    .help-description {
+        padding: 00px 0 40px 0;
+    }
+    .TEAM {
+        padding: 50px 0;
+    }
+    .integrat-area {
+        padding: 60px 0;
+    }
+    .featured-area {
+        padding: 50px 0 180px 0;
+    }
+    .appointment-area {
+        padding: 40px 0;
+    }
+    
+}
+@media (max-width:1285px){
+    .hero-main-area-slid {
+        padding-left: 20px;
+    }
+    .apply-title h1 {
+        font-size: 35px;
+        text-align: center;
+    }
+    .vission-text-area h2 {
+        padding-bottom: 10px;
+    }
+    .vission-text-area p {
+        font-size: 18px;
+    }
+    .vission-img img {
+        width: 480px;
+        height: 276px;
+    }
+    .vission-area {
+        margin: 30px 0;
+    }
+    section.ceo-detail {
+        padding: 20px 0;
+    }
+    
+    .ceo-decription-area p {
+        font-size: 22px;
+    }
+    .todd-and-team {
+        margin-top: 40px;
+    }
+    .improve-icon img {
+        width: 100px;
+    }
+    .hos-hd h1 {
+        padding: 65px 0 80px 0;
+    }
+    .hospital-love {
+        padding-bottom: 100px;
+    }
+    .rpm-detail-title h2 {
+        font-size: 45px;
+    }
+    .WORK {
+        padding: 20px 0 400px;
+    }
+    .benefit-title {
+        padding: 40px 80px;
+    }
+    .work-boxs {
+        width: 390px;
+    }
+    .rpm-detail-title {
+        padding: 20px 80px;
+    }
+    .level-numbers-area {
+        padding: 50px 0 0 0;
+    }
+    .thoughts-boxs {
+        width: 390px;
+    }
+    .hos-box-design p {
+        font-size: 20px;
+        padding: 0px 86px;
+        line-height: 30px;
+    }
+    .c-email-area {
+        justify-content: space-around;
+        gap: 0px;
+        flex-wrap: wrap;
+    }
+    .demo-btn a {
+        width: 166px;
+    }
+    .opportun-img img {
+        max-width: 415px;
+    }
+    .com-title {
+        padding: 0px 0;
+    }
+    .com-para p {
+        font-size: 16px;
+        line-height: 25px;
+    }
+
+    .com-details-2::before {
+        left: -24%;
+    }
+    .contact-us-sec::before {
+        left: -25%;
+    }
+    .why-work-telemart-sec::before {
+        left: -27%;
+    }
+    .rpm-count-img {
+        left: 0px;
+    }
+    .job-title h2 {
+        font-size: 22px;
+    }
+    .apply-slider-btns {
+        left: -28px;
+        width: 105%;
+    }
+    .calc-title h1 {
+        font-size: 26px;
+    }
+    .rpm-count-img img {
+        width: 70px;
+    }
+    .demo-btn button {
+        padding: 15px 0;
+        width: 160px;
+    }
+    .footer-logo {
+        padding-left: 30px;
+    }
+    .hd-nav-li a {
+        font-size: 18px;
+    }
+    ul.hd-nav-area {
+        gap: 0 20px;
+    }
+    .rpm-detail {
+        padding: 40px 0;
+    }
+}
+@media (max-width:1207px){
+    .thoughts-boxs {
+        height: 285px;
+    }
+
+    .work-boxs {
+        width: 340px;
+    }
+    .rpm-detail-title h2 {
+        font-size: 38px;
+    }
+    .hos-box-design-main {
+        /* width: 400px;
+        height: 400px; */
+        margin: 25px;
+    }
+    .insure-dt p {
+        line-height: 30px;
+    }
+    .insure-dt {
+        padding: 0 20px;
+    }
+    .doc-box-desc p {
+        font-size: 20px;
+        line-height: 35px;
+    }
+    .accurate-box-area {
+        height: 900px;
+    }
+    .benefit-boxs {
+        width: 400px;
+    }
+    .thoughts-boxs {
+        width: 340px;
+    }
+    .improve-title h3 {
+        font-size: 45px;
+        text-align: center;
+        line-height: 52px;
+    }
+    .com-title {
+        font-size: 40px;
+    }
+    .improve-icon h2 {
+        font-size: 27px;
+    }
+    .remote-img-title h1 {
+        font-size: 27px;
+
+    }
+    .container{
+        max-width: 1140px;
+    }
+    .footer-logo {
+        padding-left: 0px;
+    }
+    .remote-calculation-area {
+        padding: 0px 20px;
+    }
+    .sol-tab-btn button {
+        padding: 50px 15px;
+        line-height: 28px;
+        font-size: 22px;
+    }
+}
+@media (max-width:1030px){
+    .head-para-area {
+        display: none;
+    }
+    .main-links-head {
+        display: none;
+    }
+    .become-client-bnner {
+    padding: 85px 0 16px;
+}
+    .login-input-area {
+        padding: 80px 0;
+    }
+    section.insure-sec {
+        margin-top: 0px;
+    }
+    .nc-img {
+        width: 305px;
+        height: 448px;
+    }
+    .nc-img img {
+        width: 306px;
+        height: 448px;
+    }
+    .hero-title h2 {
+        font-size: 68px;
+    }
+    .hero-para p {
+        font-size: 18px;
+    }
+    .hero-main-area-slid {
+        padding-left: 0px;
+    }
+    .level-hd h1 {
+        font-size: 30px;
+        line-height: 52px;
+    }
+    .integrate-slider h2 {
+        text-align: center;
+    }
+    .vission-area {
+        gap: 30px;
+    }
+    .todd-and-team img {
+        height: 470px;
+    }
+    .todd-and-team h1 {
+        font-size: 33px;
+    }
+
+    .rpm-detail-title h2 {
+        line-height: 53px;
+    }
+    .reverse{
+        flex-direction: column-reverse;
+    }
+    .doc-box-desc {
+        margin: 15px 25px;
+    }
+    .doc-desc-area{
+        gap: 0;
+      }
+    .doc-desc-mob-slider{
+        display: block;
+      }
+      .doc-box-desc {
+        margin: 12px 12px;
+        width: 297px;
+        display: flex !important;
+        align-items: center;
+    }
+
+    .work-number1::before {
+        left: 0px;
+    }
+    .work-number2::before {
+        left: -20px;
+    }
+    .work-number3::before {
+        left: -20px;
+    }
+    .work-number4::before {
+        left: -20px;
+    }
+    .work-number5::before {
+        left: -20px;
+    }
+    .work-number6::before {
+        left: -20px;
+    }
+    .work-number7::before {
+        left: -10px;
+    }
+    .work-number8::before {
+        left: -20px;
+    }
+    .benefit-boxs {
+        width: 350px;
+        margin-left: 60px;
+    }
+    .hos-box-design-main:hover {
+        transform: rotate(45deg);
+        transition: 0.5s;
+    }
+    .hos-hd h1 {
+        padding: 45px 0 45px 0px;
+    }
+    .hos-desc-area {
+        height: 100%;
+        margin: 0;
+        DISPLAY: FLEX;
+        FLEX-WRAP: WRAP;
+        justify-content: center;
+    }
+    .hospital-love {
+        padding-bottom: 40px;
+    }
+    .hos-div-2 {
+        top: 19%;
+    }
+    .hos-div-5 {
+        bottom: 0%;
+        position: relative;
+    }
+    .hos-div-4 {
+        bottom: 0%;
+    }
+    .hos-div-3 {
+        position: absolute;
+        left: 0;
+        top: 38%;
+        transform: unset;
+    }
+    .insure-dt p {
+        line-height: 60px;
+        font-size: 22px;
+    }
+    .insure-dt h2 {
+        font-size: 30px;
+    }
+    .insure-dt {
+        left: 50%;
+        top: 70%;
+        transform: translate(-50%, -50%);
+        width: 80%;
+    }
+    .sol-tab-btn button {
+        padding: 35px 11px;
+        line-height: 28px;
+        font-size: 22px;
+    }
+    .benefit-title h2 {
+        font-size: 40px;
+    }
+    .accure-hd {
+        color: #212121;
+    }
+    .accurate-box-area {
+        height: 700px;
+        margin-top: 25px;
+    }
+    .acute-care {
+        margin-top: 10px;
+    }
+    .WORK {
+        padding: 20px 0 35px;
+    }
+    .work-boxs {
+        width: 280px;
+    }
+    .thought-hd h2 {
+        padding:30px;
+        font-size: 40px;
+    }
+    .work-hd h2 {
+        font-size: 40px;
+    }
+    .hos-hd h1 {
+        font-size: 40px;
+    }
+    .doc-hd h1 {
+        font-size: 40px;
+        padding: 30px;
+    }
+    .doctor-love {
+        padding: 0  0 30px 0;
+    }
+    .insure-hd h1 {
+        font-size: 40px;
+    }
+    .why-pt-hd h1 {
+        font-size: 40px;
+    }
+    section.thoughts-slider{
+        display: flex;
+      }
+    .thoughts-boxs {
+        margin: 20px 20px 20px 20px;
+    }
+    .thoughts-area {
+        display: unset;
+    }
+    .thoughts{
+        display: none;
+    }
+    .remote-calculation-area {
+        margin: 30px 0px;
+    }
+    /* .rpm-detail::before {
+        right: -17%;
+        top: -40%;
+    } */
+    .help-title h2 {
+        font-size: 48px;
+        text-align: center;
+        line-height: 52px;
+    }
+    .c-email-area {
+        gap: 15px;
+    }
+    .contact-detail-area {
+        padding: 40px 20px  ;
+    }
+    .c-check-title h2 {
+        font-size: 26px;
+    }
+    .our-newsletter-sec {
+        padding: 20px;
+    }
+    .upload-file-main {
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+    }
+    .apply-slider-btns {
+        left: -28px;
+        width: 107%;
+    }
+    .apply-title p br {
+        display: none;
+    }
+    .apply-sec {
+        padding: 50px 0;
+    }
+    .aply-btn {
+        padding: 30px 0 0 0;
+    }
+    .com-details-2 {
+        padding: 30px 0;
+    }
+    .work-telemart-title br {
+        display: none;
+    }
+    .work-telemart-para {
+        margin: 10px 0 0px;
+    }
+    .work-telemart-para {
+        font-size: 18px;
+    }
+    .employ-com-title p {
+        font-size: 18px;
+    }
+    .why-work-telemart-sec::after{
+        display: none;
+    }
+    .improve-icon {
+        padding: 25px 0 0 0;
+        height: 300px;
+    }
+    .work-telemart-title {
+        font-size: 35px;
+    }
+    .success-span {
+        font-size: 18px;
+    }
+    .oportune-title h2 {
+        font-size: 34px;
+    }
+    .feature-videos-area {
+        width: 40%;
+    }
+    .feature-area.prod-slider.active {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .opportun-img img {
+        max-width: 350px;
+    }
+    header {
+        padding: 15px 0;
+    }
+    .hd-second-logo {
+        width: 250px;
+        position: relative;
+        left: -23px;
+    }
+    .ord-1{
+        order: -1;
+    }
+    ul.hd-nav-area.active {
+        transform: translateX( 0px);
+    }
+    .mob-menu-btn {
+        font-size: 35px;
+        display: block;
+    }
+    .menu-flex-img {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .hd-first-logo {
+        width: 175px;
+    }
+    .menu-flex-img {
+        width: 225px;
+    }
+    .side-nav-close-btn {
+        position: absolute;
+        right: 10px;
+        top: 10px;
+        display: flex;
+        color: white;
+    }
+    .profile-search {
+        font-size: 16px;
+    }
+    .profile-search-area.profile-search-mob {
+        flex-direction: column;
+        align-items: unset;
+        gap: 20px;
+        display: flex;
+    }
+    .hd-link {
+        display: none;
+    }
+    ul.hd-nav-area {
+        width: 35%;
+        display: flex;
+        flex-direction: column;
+        align-items: unset;
+        background-color: #231f20;
+        position: fixed;
+        height: 100vh;
+        gap: 16px;
+        padding: 27px;
+        top: 0;
+        left: 0px;
+        z-index: 999999999999;
+        font-size: 30px;
+        overflow-y: auto;
+        transform: translateX(-500px);
+        transition: 0.8s;
+    }
+    .profile-mob-search{
+        display: flex;
+    }
+    .hd-link-mob {
+        flex-direction: column;
+        align-items: unset;
+        gap: 15px;
+        display: flex;
+    }
+    .profile-search-area {
+        display: none;
+    }
+    .hd-link-mob a {
+        color: white;
+    }
+    .header-nav {
+        background: transparent;
+    }
+    .improve-title h3 {
+        font-size: 40px;
+        text-align: center;
+    }   
+    .container{
+        max-width: 960px;
+    }
+    .improve-icon h2 {
+        font-size: 20px;
+        line-height: 30px;
+    }
+    .improve-icon h2 span {
+        font-size: 35px;
+    }
+    .slider-img-area {
+        flex-direction: column;
+    }
+    .slider-img {
+        position: relative;
+        width: 67%;
+    }
+    .slider-detail-area {
+        width: 100%;
+        margin-top: 10px;
+    }
+    .com-vedio img {
+        width: 100%;
+    }
+
+    .com-title {
+        font-size: 30px;
+        line-height: 36px;
+    }
+    /*.content-team {*/
+    /*    top: 109%;*/
+    /*}*/
+    .content-team h2 {
+        font-size: 22px;
+    }
+    .integrate-detail-area {
+        flex-direction: column;
+    }
+    .integrate-detail-area-reverse{
+        flex-direction: column-reverse;
+    }
+    .integrate-detail {
+        width: 95%;
+    }
+    .integrate-img {
+        width: 56%;
+    }
+    .rpm-detail {
+        padding: 0;
+    }
+    .hos-box-design-main {
+        transform: rotate(0deg);
+        transition: 0.5s;
+        border: 15px solid #BBEDFF;
+    }
+    .hos-box-design-main {
+        width: 400px;
+        height: 300px;
+    }
+    .hos-box-design-main:hover {
+        transform: rotate(0deg);
+        transition: 0.5s;
+        border: 15px solid #BBEDFF;
+    }
+    .hos-div-1 {
+        top: 0;
+        position: relative;
+
+    }
+    .hos-div-2 {
+        top: 0;
+        position: relative;
+    }
+    .hos-div-3 {
+        top: 0%;
+        position: relative;
+    }
+    .hos-div-4 {
+        top: 0;
+        left:0;
+        bottom: unset;
+        position: relative;
+        transform: unset;
+    }
+    .js {
+        justify-content: center;
+        display: flex;
+        align-items: center;
+    }
+    .level-img img {
+        width: 400px;
+    }
+}
+@media (max-width:991px){
+    .work-telemart-text-area {
+        margin-top: 40px;
+    }
+    .patien-heading h2 {
+        text-align: center;
+        font-size: 38px;
+    }
+    .portal-tab-area {
+        padding: 20px;
+    }
+    .ptb-title h1 {
+        font-size: 20px;
+    }
+    .portal-tab a {
+        padding: 20px 10px;
+    }
+    .ptb-get-btn {
+        padding: 30px;
+    }
+    .patien-heading {
+        padding: 35px 0;
+    }
+
+    .mg-tb {
+        margin: 12px 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .nc-img img {
+        /* width: 100%; */
+        height: 400px;
+    }
+    .nc-img {
+        /* width: 100%; */
+        height: 398px;
+    }
+    .ceo-decription-area p {
+        font-size: 18px;
+        padding: 0px 22px;
+        line-height: 30px;
+    }
+    .flex-c {
+        flex-direction: column-reverse !important;
+        align-items: center !important;
+    }
+    .vission-area {
+        flex-direction: column;
+    }
+    .help-titls p {
+        text-align: start;
+    }
+    .work-area {
+        display: flex;
+        justify-content: center;
+        position: relative;
+        flex-wrap: wrap;
+        gap: 35px;
+        align-items: center;
+        text-align: center;
+    }
+    .work-boxs {
+        width: 330px;
+    }
+    .work-arrow1::before {
+        content: unset;
+    }
+    .work-arrow2::before {
+        content: unset;
+    }    
+    .work-arrow3::before {
+        content: unset;
+    }
+    .work-arrow4::before {
+        content: unset;
+    }
+    .work-arrow5::before {
+        content: unset;
+
+    }
+    .work-arrow6::before {
+        content: unset;
+
+    }
+    .work-arrow7::before {
+        content: unset;
+
+    }
+    .work-arrow8::before {
+        content: unset;
+    }
+    /* .work-area {
+        flex-direction: column;
+    } */
+    /* .work-boxs {
+        width: 100%;
+    } */
+    /* .rpm-detail::before {
+        right: 16%;
+        top: 25%;
+    } */
+    .improve-icon h2 {
+        font-size: 23px;
+        text-align: center;
+    }
+    .our-newsletter-sec {
+        padding: 35px;
+        margin: 45px 0 0 0;
+    }
+    .c-em {
+        padding-bottom: 20px;
+    }
+    .upload-file-main {
+        justify-content: center;
+        flex-direction: row;
+        align-items: unset;
+    }
+    .patient-list-left-area {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 30px;
+    }
+    .patient-list-type {
+        height: 60px;
+    }
+    .com-vedio img {
+        width: 65%;
+        margin: 39px;
+    }
+    .com-vedio.box-shadow {
+        display: flex;
+        justify-content: center;
+    }
+    
+    .apply-back-area {
+        padding: 20px 50px;
+    }
+    .work-telemart-img {
+        display: flex;
+        justify-content: center;
+    }
+    .why-work-telemart-sec {
+        padding: 30px 0;
+    }
+    .com-title br {
+        display: none;
+    }
+    .describe-title h3 {
+        font-size: 28px;
+    }
+    .describe-title {
+        gap: 15px;
+    }
+    .describe-web::after {
+        right: 0px;
+    }
+    .describe-web::before {
+        left: -177px;
+    }
+    .ord-9{
+        order: -1;
+    }
+    .login-form-area {
+        padding: 25px 60px;
+    }
+    .login-input-area {
+        padding: 30px 0;
+    }
+    .login-main-img {
+        padding: 30px;
+        display: flex;
+        justify-content: center;
+        padding-bottom: 0;
+    }
+    .login-main-img img {
+        width: 400px;
+    }
+    .company-details-area {
+        margin: 0;
+    }
+    .hd-second-logo {
+        display: flex;
+        justify-content: end;
+        position: unset;
+        left: unset;
+        width: unset;
+    }
+    /*.content-team {*/
+    /*    top: 106%;*/
+    /*}*/
+    footer {
+        padding: 40px 0;
+    }
+    nav.footer-nav {
+        padding: 50px 0 0 0;
+    }
+    .footer-logo {
+        width: 375px;
+    }
+    .footer-ul {
+        gap: 15px;
+    }
+    .hero-title h2 {
+        font-size: 45px;
+    }
+    .hero-para p {
+        width: 70%;
+    }
+    .remote-title H2 {
+        text-align: center;
+        line-height: 56px;
+    }
+    .remote-title H2 {
+        font-size: 37px;
+    }
+    .improve-title h3 {
+        font-size: 32px;
+    }
+    .remote-img-title h1 {
+        font-size: 25px;
+    }
+    .slider-img {
+        width: 60%;
+    }
+    .slider-detail-area {
+        width: 93%;
+    }
+    .help-detail-area {
+        flex-wrap: wrap;
+        text-align: center;
+    }
+    .integrate-img {
+        width: 75%;
+    }
+    .rel-slider-btns.slider-btn {
+        display: none;
+    }
+    .feature-btns button {
+        font-size: 18px;
+        width: 152px;
+        padding: 15px;
+    }
+    .feature-videos-area {
+        width: 65%;
+    }
+    .opportunites-area {
+        flex-direction: column;
+    }
+    .award-detail-area {
+        flex-direction: column-reverse;
+    }
+        .help-titls {
+        width: 100%;
+    }
+}
+@media (max-width:770px){
+    .become-client-bnner {
+    padding: 63px 0;
+}
+    .doc-box-desc {
+        box-shadow: unset;
+    }
+    .doc-desc-area {
+        display: none;
+    }
+    .doc-desc-mob-slider{
+        display: flex !important;
+    }
+    .hos-desc-area{
+        display: none;
+    }
+    .hos-desc-slider {
+        display: flex !important;
+        position: relative;
+        z-index: 999;
+    }
+    .web-improve-slider{
+        display:flex;
+        background-color: #231f20;
+      }
+      .improve-icon {
+        margin: 20px 10px;
+    }
+    .web-improvment {
+        display: none;
+    }
+    .req-f-table {
+        min-width: 850px;
+    }
+    .pate-det {
+        overflow: auto;
+    }
+    .vital-sec-hd h2 {
+        font-size: 42px;
+    }
+    .vital-sec-hd p {
+        font-size: 19px;
+        padding: 10px 20px 0 20px;
+    }
+    .vital-sec-hd span {
+        font-size: 28px;
+        padding: 0 20px;
+        line-height: 38px;
+    }
+    .form-title h2 {
+        font-size: 30px;
+        line-height: 42px;
+    }
+    .review-slid-main-hd h2 {
+        font-size: 40px;
+    }
+    .describe-web {
+        padding: 30px 0;
+    }
+    .reviews-slid-back {
+        padding: 50px 25px 50px;
+    }
+    .sol-tab-btns {
+        padding-bottom: 18px;
+    }
+    .sol-tab-btns P {
+        padding: 0 20px;
+        line-height: 26px;
+        font-size: 18px;
+    }
+    .level-hd h1 {
+        font-size: 32px;
+    }
+    .sol-tab-btn h2 {
+        padding: 25px 0px;
+    }
+    /* .footer-logo {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    } */
+    .benefit-title {
+        padding: 40px 00px;
+    }
+    .accurate-box-area {
+        height: fit-content;
+        margin: 0 70px;
+        margin-top: 25px;
+    }
+    .acur-para span {
+        font-size: 17px;
+    }
+    .acur-img img {
+        width: 100px;
+    }
+    .acur-para {
+        padding: 12px 20px;
+    }
+    .acur-para p {
+        font-size: 17px;
+    }
+    .sol-tab-btn button {
+        padding: 35px 0px;
+        font-size: 18px;
+    }
+    .insure-dt {
+        width: 94%;
+    }
+    .why-box {
+        height: 390px;
+    }
+    .why-det p {
+        line-height: 34px;
+        font-size: 18px;
+    }
+    .le-of-care-title p {
+        font-size: 20px;
+    }
+    img.why-img {
+        width: 90px;
+    }
+    .le-of-care-title h2 {
+        font-size: 40px; 
+    }
+    .rpm-detail-title h2 {
+        font-size: 40px;
+        line-height: 50px;
+    }
+    .rpm-detail-title {
+        padding: 20px 10px;
+    }
+    .hos-desc-area {
+        margin: 0;
+    }
+    .hos-div-1 {
+        top: -6%;
+        position: unset;
+        position: relative;
+
+    }
+    .hos-div-2 {
+        top: -6%;
+        position: unset;
+        position: relative;
+
+    }
+    .hos-div-3 {
+        top: 27%;
+        position: unset;
+        position: relative;
+
+    }
+/* 
+    .hos-div-4 {
+        position: relative;
+
+
+        top: 60%;
+        left: 50%;
+        bottom: unset;
+        transform: translateX(-50%);
+    } */
+
+    /* .hos-desc-area {
+        height: 1000px;
+    } */
+    /* .hos-desc-area {
+        height: AUTO;
+        margin: 0 ;
+        DISPLAY: FLEX;
+        FLEX-WRAP: WRAP;
+        ALIGN-ITEMS: CENTER;
+        GAP: 7PX;
+        JUSTIFY-CONTENT: CENTER;
+    } */
+    .hos-div-5 {
+        position: relative;
+        top: 0%;
+        bottom: unset;
+    }
+    .hos-box-design p {
+        padding: 0px 44px;
+    }
+    .hos-box-design-main {
+        transform: rotate(0deg);
+        transition: 0.5s;
+        border: 15px solid #BBEDFF;
+    }
+    .hos-box-design-main {
+        width: 314px;
+        height: 314px;
+        margin: 15px;
+    }
+    .hos-box-design-main:hover {
+        transform: rotate(0deg);
+        transition: 0.5s;
+        border: 15px solid #BBEDFF;
+    }
+    /*.content-team {*/
+    /*    top: 109%;*/
+    /*}*/
+    .content-team h2 {
+        font-size: 20px;
+    }
+    .remote-detail-area {
+        padding: 50px 10px;
+    }
+    /* .rpm-detail::before {
+        right: -10%;
+        top: 25%;
+    } */
+    .slider-title h5 {
+        padding: 0 0 15px 0;
+    }
+    .apply-slider-btns {
+        width: 109%;
+    }
+    .inner-sec-para br {
+        display: none;
+    }
+    .com-details::after{
+        display: none;
+    }
+    .improve-title p br {
+        display: none;
+    }
+    .com-vedio img {
+        width: 90%;
+        margin: 39px;
+    }
+    .container{
+        max-width: 720px;
+    }
+}
+@media (max-width:767px){
+    .level-hd h1 {
+        font-size: 35px;
+    }
+    .insure-dt {
+        top: 66%;
+    }
+    img.insurr-clode {
+        height: 800px;
+    }
+    .work-boxs {
+        width: 100%;
+    }
+    .work-area {
+        display: unset;
+    }
+    .work-boxs {
+        margin-bottom: 50px;
+    }
+    .work-arrow1::before {
+        position: absolute;
+        content: url(../images/bottom-arrow.png);
+        bottom: -107px !important;
+        left: 50% !important;
+        right: unset;
+        top: unset;
+        transform: translateX(-50%);
+    }
+    .work-arrow2::before {
+        position: absolute;
+        content: url(../images/bottom-arrow.png);
+        bottom: -107px !important;
+        left: 50% !important;
+        right: unset;
+        top: unset;
+        transform: translateX(-50%);
+    } .work-arrow3::before {
+        position: absolute;
+        content: url(../images/bottom-arrow.png);
+        bottom: -107px !important;
+        left: 50% !important;
+        right: unset;
+        top: unset;
+        transform: translateX(-50%);
+    }
+    .work-arrow4::before {
+        position: absolute;
+        content: url(../images/bottom-arrow.png);
+        bottom: -107px !important;
+        left: 50% !important;
+        right: unset;
+        top: unset;
+        transform: translateX(-50%);
+    }
+    .work-arrow5::before {
+        position: absolute;
+        content: url(../images/bottom-arrow.png);
+        bottom: -107px !important;
+        left: 50% !important;
+        right: unset;
+        top: unset;
+        transform: translateX(-50%);
+    }
+    .work-arrow6::before {
+        position: absolute;
+        content: url(../images/bottom-arrow.png);
+        bottom: -107px !important;
+        left: 50% !important;
+        right: unset;
+        top: unset;
+        transform: translateX(-50%);
+    }
+    .work-arrow7::before {
+        position: absolute;
+        content: url(../images/bottom-arrow.png);
+        bottom: -107px !important;
+        left: 50% !important;
+        right: unset;
+        top: unset;
+        transform: translateX(-50%);
+    }
+    .work-arrow8::before {
+        position: absolute;
+        content: url(../images/bottom-arrow.png);
+        bottom: -107px !important;
+        left: 50% !important;
+        right: unset;
+        top: unset;
+        transform: translateX(-50%);
+    }
+    .improve-title h3 {
+        font-size: 27px;
+        line-height: 40px;
+    }
+    .slider-img {
+        width: 90%;
+    }
+    .slider-img-area {
+        gap: 0px !important;
+    }
+    .contact-us-sec {
+        padding: 45px 0;
+    }
+    .cont-text-area {
+        padding: 10px 0 0;
+    }
+    .become-client-bnner {
+        padding: 45px 0 15px;
+    }
+    .inner-sec-title {
+        font-size: 45px;
+    }
+    .upload-patient-list-sec {
+        padding: 0px 0 40px 0;
+    }
+    .search-back {
+        height: 40%;
+    }
+    .search-btn-pop input {
+        width: 260px;
+    }
+    .slider-title h2 {
+        width: 100%;
+    }
+    ul.hd-nav-area {
+        width: 45%;
+    }
+    .integrate-detail {
+        width: 100%;
+    }
+    .copyright-inner {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .describe-title h3 br {
+        display: none;
+    }
+    .oportune-title h2 {
+        font-size: 30px;
+    }
+    .award-box-area {
+        margin-top: 60px;
+    }
+    .award-title h2 {
+        font-size: 44px;
+    }
+    .hero-para p {
+        width: 90%;
+    }
+    .container{
+        max-width: 700px;
+    }
+    .remote-title H2 {
+        line-height: 45px;
+    }
+    .remote-img-title h1 {
+        font-size: 30px;
+    }
+    /* .remote-detail-area {
+        padding: 50px 0 20px 0;
+    } */
+    .integrat-title h2 {
+        text-align: center;
+        line-height: 51px;
+    }
+    .integrate-img {
+        width: 89%;
+    }
+
+    .review-slid-main-hd h2 {
+        font-size: 39px;
+    }
+}
+
+@media (max-width: 500px) {
+    .footer-logo {
+        width: 100% !important;
+    }
+}
+@media (max-width:485px){
+    .login-form-area {
+        padding: 25px 20px 0;
+    }
+    .login-input-area {
+        padding: 15px 0;
+    }
+    .log-f-title h1 {
+        font-size: 16px;
+    }
+    .remember-check {
+        font-size: 17px;
+    }
+    .l-forget-link {
+        font-size: 16px;
+    }
+    .l-login-btn button {
+        font-size: 17px;
+        padding: 12px;
+    }
+    .logo-area img {
+        width: 130px;
+    }
+    .l-privacy-f p {
+        font-size: 16px;
+    }
+    .reschdule-popup {
+        height: 500px;
+        overflow: auto;
+    }
+    .describe-web::after {
+        right: -75px;
+    }
+    .apply-page-hd h1 {
+        font-size: 34px;
+    }
+    .app-respons h2 {
+        font-size: 28px;
+    }
+    .opportune-main-pageimg {
+        padding: 26px 0;
+    }
+    .opportune-main-pageimg img {
+        height: 335px;
+    }
+    .apply-page-hd p {
+        font-size: 18px;
+        line-height: 28px;
+    }
+    .sol-tab-btns {
+        border-right: none;
+    }
+    .employ-form-para h2 {
+        font-size: 24px;
+        line-height: 0;
+        padding: 19px 0;
+    }
+    .form-title h1 {
+        font-size: 37px;
+    }
+    .employ-form-para span {
+        font-size: 22px;
+        padding: 00px 0;
+    }
+    .pet-radio-input input {
+        width: 50px;
+    }
+    .pet-radio-input {
+        gap: 5px;
+    }
+    .employ-form-para {
+        padding: 15px;
+        line-height: 29px;
+        font-size: 16px;
+    }
+    .input-width {
+        width: 108%;
+    }
+    .pet-radio-input {
+        width: 100%;
+    }
+    .pet-radio {
+        flex-direction: column;
+    }
+    .pet-radio-input label {
+        width: 100%;
+        line-height: 30px;
+        font-size: 18px;
+    }
+    .pate-det {
+        flex-direction: column;
+        gap: 10px;
+        padding-bottom: 10px;
+    }
+    .submit-btn-patient {
+        padding: 30px 0;
+    }
+    .submit-btn-patient button {
+        padding: 15px;
+        width: 175px;
+        font-size: 18px;
+    }
+    .petient-title {
+        width: 100%;
+    }
+    .form-title h2 {
+        font-size: 24px;
+        line-height: 36px;
+    }
+    .rpm-form-deatil {
+        padding-top: 0;
+    }
+    .work-telemart-img img {
+        height: 260px;
+        margin: 0 19px;
+    }
+    .apply-detail-area {
+        margin: 30px 14px;
+    }
+    .apply-title h1 {
+        font-size: 28px;
+        line-height: 40px;
+    }
+    .forms-btns-area {
+        flex-direction: column;
+    }
+    .forms-btns-area a {
+        width: 100%;
+    }
+    .forms-btns-area {
+        gap: 40px;
+    }
+    .ptb-img {
+        font-size: 21px;
+        width: 60px;
+        padding: 13px 0px;
+    }
+    .patien-heading h2 {
+        font-size: 32px;
+    }
+    .patien-heading {
+        gap: 10px;
+    }
+    .sol-tab-btn h2 {
+        padding: 25px;
+        line-height: 33px;
+    }
+    .portal-tab-area {
+        padding: 0;
+    }
+    .portal-tab a {
+        gap: 10px;
+    }
+    .vission-img img {
+        width: 340px;
+        height: 197px;
+    }
+    .ceo-email-link {
+        font-size: 34px;
+    }
+    a.ceo-linkin-link {
+        font-size: 34px;
+
+    }
+    .nc-img {
+        height: 360px;
+        max-width: 260px;
+        width: 100%;
+    }
+    .nc-img img {
+        height: 363px;
+        max-width: 263px;
+        width: 100%;
+    }
+    .note-ceo-img-area {
+        display: flex;
+        justify-content: center;
+    }
+    .ceo-detail {
+        text-align: center;
+    }
+    .ceo-decription-area {
+        text-align: start;
+    }
+    .vission-text-area h2 {
+        font-size: 40px;
+    }
+    .vission-area {
+        margin: 12px;
+    }
+    .todd-and-team img {
+        height: 300px;
+    }
+    .app-respons {
+    padding: 0px 10px 80px;
+}
+.apply-page-hd {
+    padding: 0 10px;
+}
+    .help-point {
+        display: unset;
+    }
+    .insure-dt p {
+        line-height: 35px;
+    }
+    .hos-box-design-main {
+        width: 95%;
+    }
+    .doc-box-desc {
+        width: 390px;
+    }
+    .com-btn a {
+        padding: 16px 18px;
+        font-size: 16px;
+    }
+    .help-title h2 {
+        font-size: 33px;
+        line-height: 50px;
+    }
+    .appointment-area {
+        padding: 25px 0;
+    }
+    .insure-hd h1 {
+        font-size: 30px;
+        padding: 30px 0;
+    }
+    .slider-detail-area {
+        width: 96%;
+    }
+    .improve-title h3 {
+        font-size: 29px;
+        padding-bottom: 15px;
+    }
+    .doctor-love {
+        padding: 0  0 50px 0;
+    }
+    .benefit-title h2 {
+        font-size: 33px;
+        line-height: 50px;
+    }
+    .insure-dt p {
+        font-size: 18px;
+    }
+    .benefit-title p {
+        font-size: 19px;
+    }
+    .insure-dt h2 {
+        font-size: 27px;
+    }
+    .insure-dt {
+        width: 100%;
+    }
+    .work-hd h2 {
+        font-size: 33px;
+        padding: 30px 0;
+    }
+    .level-hd p {
+        font-size: 17px;
+        line-height: 28px;
+    }
+    .le-of-care-title p {
+        font-size: 18px;
+        line-height: 30px;
+    }
+    .level-hd h1 {
+        font-size: 25px;
+    }
+    .accurate-box-area {
+        padding: 25px 0;
+    }
+    .accure-hd {
+        padding: 30px 0;
+        font-size: 33px;
+    }
+    .accurate-box-area {
+        margin: 0 0px;
+        margin-top: 15px;
+    }
+    .rpm-detail {
+        padding: 20px 0;
+    }
+    .level-numbers-area {
+        padding: 25px 0 0 0;
+    }
+    .rpm-detail-title h2 {
+        font-size: 30px;
+        line-height: 38px;
+    }
+    .hos-hd h1 {
+        padding: 50px 0 50px 0;
+    }
+    .hos-desc-area {
+        height: fit-content;
+        padding: 0 0 0px;
+    }
+    .le-of-care-title h2 {
+        font-size: 32px;
+        line-height: 47px;
+    }
+    /* .hos-box-design-main {
+        width: 100%;
+        height: 300px;
+        margin: 0 0 20px;
+    } */
+    .hos-div-1 {
+        position: relative;
+    }  
+    .hos-div-2 {
+        position: relative;
+    } 
+    .hos-div-3 {
+        position: relative;
+        top: 0;
+    }
+    .hos-div-4 {
+        position: relative;
+        top: 0;
+    } 
+    .hos-div-5 {
+        position: relative;
+        top: 0;
+    } 
+    .hos-hd h1 {
+        font-size: 33px;
+    }
+    .doc-hd h1 {
+        padding: 50px 0;
+        font-size: 33px;
+    }
+    .insure-dt {
+        top: 60%;
+    }
+    img.insurr-clode {
+        height: 735px;
+    }
+    .why-box {
+        height: fit-content;
+        padding-bottom: 70px;
+    }
+    .thought-hd h2 {
+        font-size: 30px;
+    }
+    .why-pt-hd h1 {
+        font-size: 30px;
+        padding: 50px 0;
+    }
+    .sol-tab-btn button {
+        width: 100%;
+    }
+    .sol-tab-btn {
+        flex-direction: column;
+        align-items: center;
+    }
+    .content-team {
+        top: 142%;
+    }
+    .integrate-detail h2 {
+        padding: 15px 0 0 0;
+        font-size: 20px;
+    }
+    .integrate-detail span {
+        font-size: 20px;
+    }
+    .com-title {
+        font-size: 23px;
+        line-height: 36px;
+    }
+    .improve-title h3 {
+        line-height: 32px;
+    }
+    ul.slick-dots{
+        display: none !important;
+    }
+    .improve-title {
+        gap: 10px;
+    }
+    .improve-title p {
+        font-size: 17px;
+    }
+    .hero-btn a {
+        font-size: 15px;
+        padding: 16px 20px;
+    }
+    .hero-para p {
+        font-size: 17px;
+        width: 100%;
+        line-height: 26px;
+    }
+    .hero-title h2 {
+        font-size: 30px;
+        padding: 9px 0;
+    }
+    .wel-hd p {
+        font-size: 17px;
+    }
+    .oportune-title h2 {
+        line-height: 30px;
+    }
+    .oportune-title span {
+        font-size: 17px;
+    }
+    .opportune-btn button {
+        width: 180px;
+        font-size: 16px;
+    }
+    .com-vedio img {
+        width: 95%;
+        margin: 0;
+    }
+    .employ-com-title {
+        font-size: 28px !important;
+    }
+    section.rewies-main-section {
+        padding: 40px 0;
+    }
+    .reviews-slid-back {
+        padding: 25px 15px 50px;
+    }
+    .review-slid-main-hd h2 {
+        font-size: 25px;
+        padding-bottom: 25px;
+        line-height: 35px;
+    }
+    .test-read {
+        font-size: 16px !important;
+        padding: 14px 35px;
+    }
+    
+    .slider-title strong {
+        font-size: 26px;
+    }
+    .review-back-area {
+        padding: 0px;
+    }
+    .c-email-area {
+        gap: 0px;
+    }
+    .c-check {
+        width: 100%;
+    }
+    .contact-page-hd h2 {
+        font-size: 33px;
+        padding-bottom: 20px;
+    }
+    .c-email-area {
+        flex-direction: column;
+    }
+    .why-work-telemart-sec::before {
+        display: none;
+    }
+    .patient-list-type {
+        height: 45px;
+    }
+    .inner-sec-title {
+        font-size: 32px;
+    }
+.inner-sec-para {
+    font-size: 26px;
+}
+.todd-and-team h1 {
+    font-size: 27px;
+    line-height: 39px;
+}
+    .patient-list-left-area {
+        align-items: baseline;
+    }
+    .patient-list-name {
+        font-size: 18px;
+    }
+    .upload-file-main {
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+    }
+    .file-inner-title {
+        font-size: 17px;
+    }
+    .inner-pge-sb-title {
+        font-size: 26px;
+    }
+    .become-client-bnner {
+        padding: 35px 0 13px;
+    }
+    /* .improve-title h3 {
+        font-size: 30px;
+    } */
+    .work-telemart-text-area {
+        padding: 0;
+    }
+    .apply-slider-btns {
+        display: none;
+    }
+    .apply-back-area {
+        padding: 20px;
+    }
+    .search-btn-pop input {
+        width: 180px;
+    }
+    .search-back {
+        height: 25%;
+    }
+    ul.hd-nav-area {
+        width: 85%;
+    }
+    .help-titls p {
+        font-size: 18px;
+        line-height: 25px;
+    }
+    .slider-btn {
+        display: none;
+    }
+    .hero-title-area {
+        align-items: center;
+    }
+    .remote-detail-area {
+        padding: 21px 10px;
+    }
+    .feature-btns button {
+        font-size: 16px;
+        width: 120px;
+        padding: 14px;
+    }
+    .feature-tab-btn {
+        gap: 15px;
+    }
+    .feature-videos-area {
+        width: 80%;
+    }
+    .opportunites-area {
+        padding: 30px 15px;
+    }
+    .award-detail-area {
+        padding: 0 0px;
+    }
+    .award-title h2 {
+        font-size: 38px;
+    }
+    .appoint-title h1 {
+        font-size: 32px;
+    }
+    .appoint-title p {
+        font-size: 16px;
+        line-height: 25px;
+    }
+    .apoint-btn button {
+        font-size: 15px;
+        width: 220px;
+    }
+    .case-study-slider {
+        padding: 20px 0px;
+    }
+    .remote-title H2 {
+        line-height: 36px;
+        font-size: 30px;
+    }
+    .slider-btn-explore a {
+        font-size: 17px;
+        padding: 16px 30px;
+    }
+    .company-details-area {
+        margin: 0px 0px 25px 0;
+    }
+    .opportun-img img {
+        max-width: 243px;
+    }
+    .team-img img {
+        height: 420px;
+    }
+    /*.content-team {*/
+    /*    top: 112%;*/
+    /*}*/
+    /*.team-img:hover .content-team {*/
+    /*    top: 75%;*/
+    /*}*/
+    .remote-img img {
+        height: 370px;
+    }
+    .content-remote {
+        top: 150%;
+    }
+    .remote-img-title h1 {
+        font-size: 23px;
+    }
+    .oportune-title p {
+        font-size: 14px;
+        line-height: 24px;
+    }
+    .oportune-title h2 {
+        font-size: 25px;
+    }
+    .award-title p {
+        font-size: 15px;
+        line-height: 24px;
+    }
+    .award-title {
+        gap: 13px;
+    }
+    .read-btn button {
+        font-size: 15px;
+        padding: 12px 30px;
+    }
+    .integrat-area {
+        padding: 36px 0;
+    }
+    .integrat-title h2 {
+        font-size: 31px;
+    }
+    .integrat-title {
+        gap: 6px;
+    }
+    .integrat-title p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+    .award-box-area {
+        margin-top: 30px;
+    }
+    .award-area {
+        padding: 0 0 40px 0;
+    }
+    .integrate-img img {
+        height: 211px;
+    }
+    .describe-title h3 {
+        font-size: 18px;
+        line-height: 28px;
+    }
+    .describe-title p {
+        font-size: 16px;
+    }
+    .describe-web {
+        padding: 30px 0;
+    }
+    .c-check {
+        align-items: center;
+    }
+    .our-newsletter-sec {
+        position: relative;
+    }
+     .slider-title h2 {
+        font-size: 22px;
+        line-height: 29px;
+    }
+}
+@media (max-width:419px){
+    .integrat-area {
+        padding: 10px 0;
+    }
+    .g-recaptcha {
+        padding: 10px 0;
+        margin: 0 auto;
+        transform: scale(0.8);
+        float: left;
+        width: 231px;
+    }
+    .equip-main-title h2 {
+        font-size: 50px;
+    }
+    .help-title h2 {
+        font-size: 29px;
+        line-height: 43px;
+    }
+    .benefit-boxs {
+        width: 265px;
+    }
+    img.insurr-clode {
+        height: 800px;
+    }
+    .remote-title {
+        gap: 7px;
+    }
+    .remote-title p {
+        font-size: 17px;
+    }
+    .c-em input {
+        padding: 15px;
+        font-size: 14px;
+    }
+    .contact-page-hd h2 {
+        font-size: 28px;
+        line-height: 45px;
+    }
+    .c-check-title {
+        padding: 17px 15px;
+    }
+    .our-newsletter-sec {
+        padding: 30px 15px;
+    }
+    .inner-sec-para {
+        font-size: 25px;
+    }
+    .improve-title h3 {
+        font-size: 26px;
+    }
+    .improve-title p {
+        font-size: 16px;
+        line-height: 28px;
+    }
+    .inner-sec-title {
+        font-size: 27px;
+    }
+    .submit-btn.text-center.mt-5 {
+        margin-top: 24px !important;
+    }
+    .primary-btn {
+        font-size: 20px;
+    }
+    .feature-btns button {
+            width: 100%;
+    }
+    .apply-title p {
+        line-height: 28px;
+        font-size: 17px;
+    }
+    .apply-back-area {
+        padding: 35px 9px;
+    }
+    /* .feature-tab-btn {
+        flex-direction: column;
+    } */
+    .oportune-title span {
+        font-size: 16px;
+    }
+    .oportune-title h2 {
+        font-size: 23px;
+    }
+    .award-title h2 {
+        font-size: 28px;
+    }
+    .opportune-btn button {
+        width: 160px;
+        font-size: 15px;
+    }
+    .web-improvment {
+        padding: 30px 0;
+    }
+    nav.footer-nav {
+        padding: 35px 0 0 0;
+    }
+    .improve-icon i {
+        width: 70px;
+        height: 70px;
+        font-size: 28px;
+    }
+    .menu-flex-img {
+        width: 190px;
+        gap: 10px;
+    }
+    .hd-second-logo {
+        width: 127px;
+        float: right;
+    }
+    .mob-menu-btn {
+        font-size: 28px;
+    }
+    ul.footer-ul li a {
+        font-size: 15px;
+    }
+    .footer-title h2 {
+        font-size: 22px;
+    }
+    .award-title h2 {
+        font-size: 31px;
+    }
+    .integrat-title h2 {
+        font-size: 27px;
+        line-height: 40px;
+    }
+    .appoint-title h1 {
+        font-size: 27px;
+    }
+    .feat-detail p {
+        font-size: 18px;
+        padding: 15px;
+    }
+    .slider-title p {
+        font-size: 14px;
+        line-height: 24px;
+    }
+    /*.slider-title h2 {*/
+    /*    font-size: 33px;*/
+    /*}*/
+
+    .featured-title h2 {
+        font-size: 35px;
+    }
+    .featured-title p {
+        font-size: 16px;
+        line-height: 26px;
+    }
+    .hero-para p {
+        font-size: 18px;
+        line-height: 24px;
+    }
+    .hero-title h2 {
+        font-size: 35px;
+    }
+    .hero-nmb p {
+        font-size: 14px;
+    }
+    .wel-hd p {
+        font-size: 18px;
+    }
+    .hero-btn a {
+        font-size: 16px;
+        padding: 16px 25px;
+    }
+}
+@media (max-width:394px){
+    .g-recaptcha {
+        width: 145px;
+    }
+    .feature-btns button {
+        padding: 14px 23px;
+    }
+    .integrate-detail p {
+        font-size: 15px;
+    }
+    .contact-detail-area {
+        padding: 22px 20px;
+    }
+    .contact-page-hd h2 {
+        font-size: 26px;
+    }
+    .job-title p {
+        font-size: 16px;
+        line-height: 28px;
+        padding: 0 0 10px 0;
+    }
+    .com-para p {
+        font-size: 14px;
+        line-height: 23px;
+    }
+    .job-title h2 {
+        font-size: 20px;
+    }
+    .apply--btn a {
+        padding: 14px 0;
+        font-size: 16px;
+    }
+    .improve-title h3 {
+        font-size: 24px;
+    }
+    .primary-btn {
+        font-size: 15px;
+        padding: 10px 10px;
+    }
+    .com-wel-p p {
+        font-size: 16px;
+    }
+    /*.com-title {*/
+    /*    font-size: 26px;*/
+    /*}*/
+    .inner-sec-title {
+        font-size: 26px;
+    }
+    /*.slider-title h2 {*/
+    /*    font-size: 30px;*/
+    /*}*/
+    .case-study-slider {
+        padding: 10px;
+    }
+    .award-title h2 {
+        font-size: 28px;
+    }
+    .apoint-btn button {
+        font-size: 15px;
+        width: 225px;
+    }
+    .copyright-p {
+        font-size: 13px;
+    }
+    .describe-title h3 {
+        font-size: 16px;
+    }
+    .describe-title p {
+        font-size: 15px;
+    }
+    .integrate-img img {
+        height: 215px;
+    }
+    .appoint-title p {
+        font-size: 16px;
+    }
+    .appoint-title h1 {
+        font-size: 25px;
+    }
+    .upload-drag-drop {
+        width: 300px;
+    }
+}
+@media (max-width:375px){
+    .thought-hd h2 {
+        font-size: 29px;
+    }
+
+    .why-pt-hd h1 {
+        font-size: 25px;
+    }
+    .le-of-care-title h2 {
+        font-size: 29px;
+    }
+    .acur-para p {
+        line-height: 30px;
+    }
+    .acur-para span {
+        line-height: 30px;
+    }
+    .hos-hd h1 {
+        font-size: 28px;
+    }
+    .doc-hd h1 {
+        font-size: 30px;
+    }
+
+    .remote-title p {
+        font-size: 15px;
+    }
+    .news-email-btn input {
+        padding: 15px 30px;
+    }
+    .news-email-btn button {
+        padding: 15px 20px;
+    }
+    .our-newsletter-sec {
+        margin: 25px 0 0 0;
+    }
+    .news-title p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+    .news-title h2 {
+        font-size: 25px;
+        padding: 10px 0;
+    }
+    .contact-page-hd h2 {
+        font-size: 25px;
+    }
+    .c-check-title h2 {
+        font-size: 21px;
+    }
+    .c-check {      
+        padding: 10px 15px;
+    }
+    .work-telemart-title {
+        font-size: 28px;
+    }
+    .apply-title h1 {
+        font-size: 35px;
+    }
+    .apply-title p {
+        line-height: 22px;
+        font-size: 14px;
+    }
+    .apply-title {
+        gap: 12px;
+    }
+    .apply-detail-area {
+        margin: 35px 14px;
+    }
+    .success-span {
+        font-size: 15px;
+    }
+    .describe-title h3 {
+        font-size: 15px;
+    }
+    .describe-title p {
+        font-size: 14px;
+    }
+    .describe-web {
+        padding: 20px 0;
+    }
+    .featured-area {
+        padding: 30px 0 180px 0;
+    }
+    .view-btn a {
+        font-size: 16px;
+        padding: 14px 40px;
+    }
+    .feature-area {
+        padding-bottom: 35px;
+    }
+    .help-titls h2 {
+        font-size: 30px;
+    }
+    .help-titls p {
+        font-size: 16px;
+        line-height: 22px;
+    }
+    .insure-dt h2 {
+        font-size: 26px;
+    }
+.help-title h2 {
+    font-size: 29px;
+}
+    .hero-title h2 {
+        padding: 10px 0;
+    }   
+    .integrate-detail span {
+        font-size: 16px;
+    }
+    .integrate-detail p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+    .feat-detail p {
+        font-size: 16px;
+        padding: 12px;
+    }
+    .oportune-title h2 {
+        font-size: 21px;
+    }
+    .award-title h2 {
+        font-size: 26px;
+    }
+    .appoint-title h1 {
+        font-size: 24px;
+    }
+    .inner-sec-title {
+        font-size: 25px;
+    }
+}
+@media (max-width:365px){
+    .insure-dt h2 {
+        font-size: 24px;
+    }
+    .benefit-boxs {
+        width: 200px;
+    }
+    .contact-page-hd h2 {
+        font-size: 24px;
+    }
+    .improve-title h3 {
+        font-size: 23px;
+    }
+    .inner-sec-title {
+        font-size: 24px;
+    }
+    /* .inner-sec-para {
+        font-size: 13px;
+    } */
+}
+@media (max-width:320px){
+
+}
+@media (max-width:800px){
+.footer-logo {
+  text-align: start;
+}
+}
