@@ -3983,14 +3983,17 @@ include 'header.php'
 </style>
 
 <main>
-    <section class="become-client-bnner portal-opportunities-sec">
+    <section class="become-client-bnner portal-opportunities-sec" style="background-image: url('<?php echo getOptionImage('termsConditionBannerImage'); ?>');">
         <div class="container">
             <div class="row">
-                <div class="col-12">
-                    <div class="become-bnner-text-area">
-                        <h2 class="inner-sec-title">
-                            Notice of Privacy Practices for <br> Protected Health Information
+                <div class="col-12 d-flex">
+                    <div class="col-1"></div>
+                    <div class="become-bnner-text-area col-10">
+                        <h2 class="inner-sec-title ">
+                            <?php echo getOption('termsConditionBannerHeading'); ?>
                         </h2>
+                        <div class="col-1"></div>
+
                     </div>
                 </div>
             </div>
@@ -3999,6 +4002,7 @@ include 'header.php'
     <div class="privacy-sec" style="background-color:#fff !important;">
         <div class="container">
             <div class="row justify-content-center">
+
                 <!-- <div class="col-lg-12">
                     <div class="privacy-content">
                         <h2>TeleMate Health Privacy Officer</h2>
@@ -4012,8 +4016,9 @@ include 'header.php'
                     <main class="main-content-wrapper">
                         <div class="cards ">
                             <section class="layout-smg-accordion-content">
-                                <div class="width-container">
-                                    <div class="content-container">
+                                <div class="width-container cms-content">
+                                    <?php echo getOption('termsConditionContent'); ?>
+                                    <!-- <div class="content-container">
 
                                         <h4 style="text-align: center;"><span style="word-spacing: normal; color: rgb(68, 68, 68);"><strong>This notice describes how Medical information about you may be used and disclosed and how you can get access to this information. Please review it carefully.</strong></span></h4>
 
@@ -4053,306 +4058,13 @@ include 'header.php'
                                                 </ul>
                                             </div>
                                         </details>
-                                    </div>
+                                    </div> -->
                                 </div>
                             </section>
                             <section class="layout-smg-accordion-content">
                                 <div class="width-container" data-animation="inview-cascade-fade-up">
-                                    <div class="content-container">
-                                        <h2 style="text-align: center;"><strong>Your Health Information Rights</strong></h2>
 
-                                        <p>The health and billing records we maintain are the physical property of Telemate. You have the following rights with respect to your Protected Health Information</p>
-                                    </div>
-                                    <div class="accordion-wrapper">
-                                        <details class="details">
-                                            <summary class="summary simplewys">
-                                                <span class="toggle"></span>
-                                                A List of Your Rights
-                                            </summary>
-                                            <div class="accordion-content content-container">
-                                                <ol>
-                                                    <li>Request a restriction on certain uses and disclosures of your health information by delivering the request in writing to our office&mdash;we are not required to grant the request but we will comply with any request granted;</li>
-                                                    <li>Obtain a paper copy of the Notice of Privacy Practices for Protected Health Information ("Notice") by making a request at our office;</li>
-                                                    <li>Right to inspect and copy your health record and billing record&mdash;you may exercise this right by delivering the request in writing to our office using the form we provide to you upon request; appeal a denial of access to your protected health information except in certain Circumstances;</li>
-                                                    <li>Right to request that your health care record be amended to correct incomplete or incorrect information by delivering a written request to our office using the form we provide to you upon request. (The physician or other health care provider is not required to make such amendments); you may file a statement of disagreement if your amendment is denied, and require that the request for amendment and any denial be attached in all future disclosures of your protected health information;</li>
-                                                    <li>Right to receive an accounting of disclosures of your health information as required to be maintained by law by delivering a written request to our office using the form we provide to you upon request. An accounting will not include internal uses of information for treatment, payment, or operations, disclosures made to you or made at your request, or disclosures made to family members or friends in the course of providing care;</li>
-                                                    <li>Right to confidential communication by requesting that communication of your health information be made by alternative means or at an alternative location by delivering the request in writing to our office using the form we give you upon request; and,</li>
-                                                </ol>
-                                            </div>
-                                        </details>
-                                        <details class="details">
-                                            <summary class="summary simplewys">
-                                                <span class="toggle"></span>
-                                                To Exercise Your Rights
-                                            </summary>
-                                            <div class="accordion-content content-container">
-                                                <p>If you want to exercise any of the above rights, please contact Telemate Health Privacy Officer in person or in writing, during normal hours. He will provide you with assistance on the steps to take to exercise your rights.<br></p>
-                                            </div>
-                                        </details>
-                                    </div>
                                 </div>
-                            </section>
-                            <section class="layout-smg-accordion-content">
-                                <div class="width-container" data-animation="inview-cascade-fade-up">
-                                    <div class="content-container">
-                                        <h2 style="text-align: center;"><strong>Telemate's Responsibilities</strong></h2>
-                                    </div>
-                                    <div class="accordion-wrapper">
-                                        <details class="details">
-                                            <summary class="summary simplewys">
-                                                <span class="toggle"></span>
-                                                We Are Required To:
-                                            </summary>
-                                            <div class="accordion-content content-container">
-                                                <p>Telemate is required to:</p>
-
-                                                <ul>
-                                                    <li>Maintain the privacy of your health information as required by law;</li>
-                                                    <li>Provide you with a notice as to our duties and privacy practices as to the information we collect and maintain about you;</li>
-                                                    <li>Abide by the terms of this Notice;</li>
-                                                    <li>Notify you if we cannot accommodate a requested restriction or request; and</li>
-                                                    <li>Accommodate your reasonable requests regarding methods to communicate health information with you.</li>
-                                                    <li>Accommodate your request for an accounting of disclosures.</li>
-                                                    <li>Notify you in the event there is a breach of unsecured protected health information.</li>
-                                                </ul>
-                                            </div>
-                                        </details>
-                                        <details class="details">
-                                            <summary class="summary simplewys">
-                                                <span class="toggle"></span>
-                                                We Reserve The Right To:
-                                            </summary>
-                                            <div class="accordion-content content-container">
-                                                <p>We reserve the right to amend, change, or eliminate provisions in our privacy practices and access practices and to enact new provisions regarding the protected health information we maintain. If our information practices change, we will amend our Notice. You are entitled to receive a revised copy of the Notice by calling and requesting a copy of our "Notice" or by visiting our office and picking up a copy.<br></p>
-                                            </div>
-                                        </details>
-                                    </div>
-                                </div>
-                            </section>
-                            <section class="layout-smg-full-width-content center-aligned">
-                                <div class="width-container grid-container" data-animation="inview-cascade-fade-up">
-                                    <div class="content-container">
-                                        <h2 style="text-align: center;"><strong>To Request Information or File a Complaint</strong></h2>
-
-                                        <p><span style="color: rgb(106, 106, 106); word-spacing: normal;">If you have questions, would like additional information, or want to report a problem regarding the handling of your information, you may contact:</span></p>
-                                        <div class="privacy-content">
-                                            <h2>TeleMate Health Privacy Officer</h2>
-                                            <p>1101 Donelson Ave #424</p>
-                                            <p>Old Hickory, TN 37138</p>
-                                            <p><a href="tel:8776319660">877-631-9660</a> ext. 6</p>
-                                            <p><a href="mailto:privacyoffice@telematehealth.com">privacyoffice@telematehealth.com</a></p>
-                                        </div>
-
-                                        <p align="center">Additionally, if you believe your privacy rights have been violated, you may file a written complaint at our office by delivering the written complaint to the Privacy Officer. You may also file a complaint by mailing it or e-mailing it to the Secretary of Health and Human Services
-
-                                            We cannot, and will not, require you to waive the right to file a complaint with the Secretary of Health and Human Services (HHS) as a condition of receiving treatment from the office.
-
-                                            We cannot, and will not, retaliate against you for filing a complaint with the Secretary of Health and Human Services.</p>
-                                    </div>
-                                </div>
-                            </section>
-                            <section class="layout-smg-accordion-content">
-                                <div class="width-container" data-animation="inview-cascade-fade-up">
-                                    <div class="content-container">
-                                        <h3><strong>Following is a list of other uses and disclosures allowed by the Privacy Rule:</strong></h3>
-                                    </div>
-                                    <div class="accordion-wrapper">
-                                        <details class="details">
-                                            <summary class="summary simplewys">
-                                                <span class="toggle"></span>
-                                                Patient Contact<br>
-                                            </summary>
-                                            <div class="accordion-content content-container">We may contact you to provide you with appointment reminders, with information about treatment alternatives, or with information about other health-related benefits and services that may be of interest to you. We may contact you as part of a fund raising effort.</div>
-                                        </details>
-                                        <details class="details">
-                                            <summary class="summary simplewys">
-                                                <span class="toggle"></span>
-                                                Notification - Opportunity to Agree or Object
-                                            </summary>
-                                            <div class="accordion-content content-container">Unless you object we may use or disclose your protected health information to notify, or assist in notifying, a family member, personal representative, or other person responsible for your care, about your location, and about your general condition, or your death.<br><br>
-                                                <p><strong>Communication with Family</strong> - Using our best judgment, we may disclose to a family member, other relative, close personal friend, or any other person you identify, health information relevant to that person's involvement in your care or in payment for such care if you do not object or in an emergency.</p>
-
-                                                <p>We may use and disclose your protected health information to assist in disaster relief efforts.</p>
-
-                                                <p>Opportunity to Agree or Object Not Required</p>
-                                            </div>
-                                        </details>
-                                    </div>
-                                </div>
-                            </section>
-                            <section class="layout-smg-accordion-content">
-                                <div class="width-container" data-animation="inview-cascade-fade-up">
-                                    <div class="content-container">
-                                        <p></p>
-                                        <h2 style="text-align: center;"><strong>SMS Texting Terms &amp; Conditions</strong></h2>
-
-                                        <p>This texting terms and conditions applies when you give
-                                            prior express consent to get text messages from Telemate Health Group.
-                                            Text messaging may include one-time or recurring texts related to one or more
-                                            of the following programs:<o:p></o:p>
-                                        </p>
-                                    </div>
-                                    <div class="accordion-wrapper">
-                                        <details class="details">
-                                            <summary class="summary simplewys">
-                                                <span class="toggle"></span>
-                                                <strong>Healthcare Reminders</strong>
-                                            </summary>
-                                            <div class="accordion-content content-container">
-                                                <!-- <p>Messages
-                                                    may include reminders such as preventive health screens, flu shots, mammograms,
-                                                    etc.</p> -->
-                                                <p>Messages may include medication, appointment or device reading reminders and notifications of missed calls from your TeleMate Health nurse or provider. </p>
-                                            </div>
-                                        </details>
-                                        <details class="details">
-                                            <summary class="summary simplewys">
-                                                <span class="toggle"></span>
-                                                <strong>Medication Reminders</strong>
-                                            </summary>
-                                            <div class="accordion-content content-container">
-                                                <p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-                                                    Specific
-                                                    or general reminders when it's time to take your medication.</p>
-                                            </div>
-                                        </details>
-                                        <details class="details">
-                                            <summary class="summary simplewys">
-                                                <span class="toggle"></span>
-                                                <strong>Claims, Billing, &amp; Payment</strong>
-                                            </summary>
-                                            <div class="accordion-content content-container">
-                                                <p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-                                                    Messages
-                                                    may include notifications that a claim has been processed, or payment is due.</p>
-                                            </div>
-                                        </details>
-                                        <details class="details">
-                                            <summary class="summary simplewys">
-                                                <span class="toggle"></span>
-                                                <strong>Programs &amp; Services</strong>
-                                            </summary>
-                                            <div class="accordion-content content-container">
-                                                <!-- <p> Messages
-                                                    may include information about programs or services that are related to your
-                                                    existing healthcare treatment plan/options such as: diabetes, heart conditions,
-                                                    cancer care, wellness, weight management, quit smoking, patient status, waiting
-                                                    room notifications, etc.</p> -->
-                                                <p> Messages
-                                                    may include information about programs or services that are related to your
-                                                    existing healthcare treatment plan/options related to your chronic conditions, management, and preventative education and intervention</p>
-                                            </div>
-                                        </details>
-                                    </div>
-                                </div>
-                            </section>
-                            <section class="layout-smg-full-width-content center-aligned">
-                                <div class="width-container grid-container" data-animation="inview-cascade-fade-up">
-                                    <div class="content-container">
-                                        <p>The only way to end text messages for a specific texting
-                                            program is to reply STOP. You understand and approve that replying STOP to one
-                                            texting program will not opt you out of all programs that you are enrolled in.
-                                            You must reply STOP to each texting program for which you no longer want to
-                                            participate.<o:p></o:p>
-                                        </p>
-
-                                        <p>After you send STOP to us, we may send you a message to make
-                                            sure that you no longer want to get text messages from that particular program.
-                                            After this, you will no longer get text messages from us from that texting
-                                            program. If you want to join again, just sign up as you did the first time, and
-                                            we will start sending text messages to you from the programs you requested.
-                                            Message frequency varies.<span> </span>Message and
-                                            data rates may apply.<o:p></o:p>
-                                        </p>
-
-                                        <p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-                                        </p>
-
-                                        <p><strong>No mobile opt-in or text message consent will be shared
-                                                with third parties for marketing purposes.</strong></p>
-                                    </div>
-                                </div>
-                            </section>
-                            <section class="layout-smg-accordion-content">
-                                <div class="width-container">
-                                    <div class="content-container">
-                                        <ul>
-                                            <h2 style="text-align: center;"><strong>Other Uses and Disclosures</strong></h2>
-
-                                            <li>Other uses and disclosures besides those identified in this Notice will be made only as otherwise authorized by law or with your written authorization which you may revoke except to the extent information or action has already been taken.</li>
-                                        </ul>
-
-                                        <h2 style="text-align: center; "><strong>Website</strong></h2>
-
-                                        <ul>
-                                            <li>If we maintain a website that provides information about our entity, this Notice will be on the website. Please go to <a href="https://telematehealth.com/">https://telematehealth.com</a>.</li>
-                                        </ul>
-
-                                        <p><br></p>
-                                    </div>
-                                    <div class="accordion-wrapper">
-                                        <details class="details">
-                                            <summary class="summary simplewys">
-                                                <span class="toggle"></span>
-                                                USES AND DISCLOSURES REQUIRING YOUR AUTHORIZATION
-                                            </summary>
-                                            <div class="accordion-content content-container">
-                                                <!-- <p align="center">Psychotherapy notes- authorization must be obtained for any use or disclosure of psychotherapy notes except to carry out Treatment, Payment, or Operations or to defend ourselves in a legal action brought by the subject of the notes.<br></p> -->
-                                                <ul>
-                                                    <li>Marketing- authorization must be obtained except if the communication is in the form of a face-to-face communication or in the form of a promotional gift by your healthcare provider.</li>
-                                                    <li>Sale- authorization must be obtained prior to any disclosure for the sale of protected health information.</li>
-                                                </ul>
-                                            </div>
-                                        </details>
-                                    </div> 
-                                </div>
-                            </section>
-                        </div>
                     </main>
                 </div>
             </div>
@@ -4362,4 +4074,52 @@ include 'header.php'
 
 <?php
 include 'footer.php'
-?> 
+?>
+
+
+<script>
+    $(document).ready(function() {
+        // Select the content area where your dynamic content is loaded.
+        const $contentArea = $('.cms-content');
+
+        // Find all images that are floated (either left or right) within the content area.
+        $contentArea.find('img').each(function() {
+            const $img = $(this);
+            const floatStyle = $img.css('float');
+
+            // Check if the image has a float property.
+            if (floatStyle === 'left' || floatStyle === 'right') {
+                // Find the parent element that contains both the image and the surrounding text.
+                const $parent = $img.parent();
+
+                // Check if the parent is a paragraph (<p>) or another block element.
+                // This is a simple check to ensure we are targeting the right container.
+                if ($parent.is('p') || $parent.is('div')) {
+                    // Add a clearfix class to the parent.
+                    // You will need to define the .clearfix CSS class as shown below.
+                    $parent.addClass('clearfix');
+                }
+            }
+        });
+    });
+</script>
+<script>
+$(document).ready(function() {
+    // Find all the accordions generated by the TinyMCE editor.
+    $('.mce-accordion').each(function() {
+        const $accordion = $(this);
+        
+        // Apply the main accordion wrapper class.
+        $accordion.wrap('<div class="accordion-wrapper"></div>');
+        
+        // Add the 'details' class to the details element itself.
+        $accordion.addClass('details');
+        
+        // Find the summary and apply the correct classes to it.
+        $accordion.find('summary').addClass('summary simplewys').prepend('<span class="toggle"></span>');
+        
+        // Wrap the content inside the details with the correct classes.
+        $accordion.children('ul, p,ol,strong,h1,h2,h3,h4,h5,h6,table,a').wrap('<div class="accordion-content content-container"></div>');
+    });
+});
+</script>

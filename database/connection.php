@@ -189,12 +189,12 @@ function getRow($table, $where = [])
 function getOptionImage($name)
 {
     $option = getOption($name);
-    return "http://127.0.0.1:8000/admin/" . $option;
+    return "http://127.0.0.1:8000/" . $option;
 }
 
 function getImage($name)
 {
-    return "http://127.0.0.1:8000/admin/" . $name;
+    return "http://127.0.0.1:8000/" . $name;
 }
 
 function isOdd($number) {

@@ -7,13 +7,13 @@ include 'header.php'
     }
 </style>
 <main>
-    <section class="become-client-bnner portal-opportunities-sec">
+    <section class="become-client-bnner portal-opportunities-sec" style="background-image: url('<?php echo getOptionImage('hipaaBannerImage') ?>');">
         <div class="container">
             <div class="row">
                 <div class="col-12">
                     <div class="become-bnner-text-area">
                         <h2 class="inner-sec-title">
-                            HIPAA
+                            <?php echo getOption('hipaaBannerHeading') ?>
                         </h2>
                     </div>
                 </div>
@@ -32,8 +32,9 @@ include 'header.php'
                         <p><a href="mailto:privacyoffice@telematehealth.com">privacyoffice@telematehealth.com</a></p>
                     </div>
                 </div> -->
-                <div class="col-12 col-lg-10 col-xl-8">
-                    <p>For questions regarding HIPAA related matters, please contact the Privacy Officer, Jillian Marcus, at <a class="maroon underline" href="mailto:support@telematehealth.com">support@telematehealth.com</a> or <a class="maroon underline" href="tel:8776319660">877-631-9660</a>.</p>
+                <div class="col-12">
+                    <?php echo getOption('hipaaContent'); ?>
+                <!-- <p>For questions regarding HIPAA related matters, please contact the Privacy Officer, Jillian Marcus, at <a class="maroon underline" href="mailto:support@telematehealth.com">support@telematehealth.com</a> or <a class="maroon underline" href="tel:8776319660">877-631-9660</a>.</p>
 
                     <p class="mb-3"><a class="maroon underline bold text-black" href="#">Notice of Privacy Practices*</a></p>
 
@@ -131,7 +132,7 @@ include 'header.php'
 
                     <p class="mb-3"><a class="maroon underline bold" href="#">HIPAA Policy 77 - Information Blocking</a></p>
 
-                    <p class="mb-80 hippa-p"><span>*Note – Facility based Providers will use and abide by the Facility’s Notice of Privacy Practices.</span></p>
+                    <p class="mb-80 hippa-p"><span>*Note – Facility based Providers will use and abide by the Facility’s Notice of Privacy Practices.</span></p> -->
                 </div>
 
             </div>
