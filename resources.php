@@ -20,11 +20,15 @@ include 'header.php'
             <div class="row align-items-center">
                 <div class="col-lg-6">
                     <div class="links-area">
-                        <a href="https://www.caringinfo.org/planning/advance-directives/by-state/" data-target="box1">
+                        <?php $resources = getResults('resources'); ?>
+                        <?php foreach ($resources as $resource) : ?>
+
+                        <a href="<?php echo $resource->resource_link; ?>" data-target="box1">
                             <img src="assets/images/link-img.png" alt="">
-                            <p>Advanced Directive By State</p>
+                            <p><?php echo $resource->resource; ?></p>
                         </a>
-                        <a href="https://www.mealsonwheelsamerica.org/find-meals-and-services/" data-target="box2">
+                        <?php endforeach; ?>
+                        <!-- <a href="https://www.mealsonwheelsamerica.org/find-meals-and-services/" data-target="box2">
                             <img src="assets/images/link-img.png" alt="">
                             <p>Meals on Wheels</p>
                         </a>
@@ -39,7 +43,7 @@ include 'header.php'
                         <a href="https://www.uwtn.org/your-local-uw" data-target="box5">
                             <img src="assets/images/link-img.png" alt="">
                             <p>Tennessee United Way</p>
-                        </a>
+                        </a> -->
                     </div>
                 </div>
                 <div class="col-lg-6">

@@ -33,13 +33,16 @@ include 'header.php'
                         <p><a href="mailto:privacyoffice@telematehealth.com">privacyoffice@telematehealth.com</a></p>
                     </div>
                 </div> -->
-                <div class="col-12 col-lg-9 cms-content">
-                    <?php echo getOption('privacyPolicyContent'); ?>
+                <div class="col-12 col-lg-9 ">
 
+                <div class="cms-content">
+
+                    <?php echo getOption('privacyPolicyContent'); ?>
+                </div>
 
                     <!-- <p><strong>Note: This policy relates specifically to our&nbsp;website. For HIPAA Polices and Notice of Privacy Practices, please <a class="maroon" href="#">visit this page</a>.</strong></p> -->
 
-                <!-- <div>
+                    <!-- <div>
                         <p>Telemate Healthcare, its affiliates, and subsidiaries (“<strong>Telemate Healthcare</strong>” “<strong>we</strong>,” “<strong>our</strong>,” or “<strong>us</strong>”) values your privacy. This Privacy Policy (“<strong>Policy</strong>”) describes how Telemate Healthcare collects, uses, discloses, and otherwise processes personal information described in this Policy, as well as the rights and choices individuals may have regarding such personal information.</p>
 
                         <p>For additional information about the privacy choices you may have regarding your personal information, please review Section 6, <a class="maroon underline" href="#choices">Your Privacy Choices</a>.</p>
@@ -415,7 +418,9 @@ include 'header.php'
             </div>
         </div>
     </div>
+
 </main>
+</a>
 <!-- border: 1px solid #000000; padding: 10px; -->
 <?php
 include 'footer.php';

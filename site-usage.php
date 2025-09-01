@@ -4,12 +4,12 @@ include 'header.php'
 
 <main>
     <section class="become-client-bnner portal-opportunities-sec" style="background-image: url('<?php echo getOptionImage('siteUsageBannerImage'); ?>');">
-        <div class="container"> 
+        <div class="container">
             <div class="row">
                 <div class="col-12">
                     <div class="become-bnner-text-area">
-                        <h2 class="inner-sec-title .cms-content">
-                            <?php echo getOption('siteUsageBannerHeading') ; ?>
+                        <h2 class="inner-sec-title ">
+                            <?php echo getOption('siteUsageBannerHeading'); ?>
                         </h2>
                     </div>
                 </div>
@@ -29,7 +29,9 @@ include 'header.php'
                     </div>
                 </div> -->
                 <div class="col-12">
-                    <?php echo getOption('siteUsageContent'); ?>
+                    <div class="cms-content">
+                        <?php echo getOption('siteUsageContent'); ?>
+                    </div>
                     <!-- <p>USE OF THIS WEB SITE CONSTITUTES YOUR AGREEMENT TO THE FOLLOWING TERMS OF USE. IF YOU DO NOT AGREE TO THESE TERMS, YOU SHOULD DISCONTINUE USE OF THIS WEB SITE IMMEDIATELY</p>
                     <p>The information contained on this website is believed to be reliable when posted. However, neither Telemate Healthcare nor its affiliated or managed companies (collectively “Telemate Healthcare”) make any warranties or representations, either express or implied, with respect to the accuracy, or completeness, suitability or availability of the web site or its contents. Information may be changed or updated without notice and may contain technical inaccuracies or typographical errors. The information is provided “as is” and Telemate Healthcare hereby disclaims all warranties, express or implied, including warranties of merchantability and fitness for a particular purpose. Telemate Healthcare shall not be liable for damages of any kind arising out of or in connection with the use of this web site. This web site is for your personal use only. All communications, emails, feedback, messages and other materials (subsequently referred to as communications) transmitted to this site will be treated as non-confidential and non-proprietary.</p>
                     <p>All such communications shall become the sole and exclusive property of Telemate Healthcare, which shall have no   of any kind with respect to such communications and shall be free to reproduce, use, disclose, exhibit, display, transform, create derivative works and distribute the communications to others without limitation. Further, Telemate Healthcare shall be free to use any ideas, concepts, know-how or techniques contained in such communications for any purpose whatsoever.</p>

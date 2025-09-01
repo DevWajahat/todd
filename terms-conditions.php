@@ -4016,8 +4016,10 @@ include 'header.php'
                     <main class="main-content-wrapper">
                         <div class="cards ">
                             <section class="layout-smg-accordion-content">
-                                <div class="width-container cms-content">
-                                    <?php echo getOption('termsConditionContent'); ?>
+                                <div class="width-container ">
+                                    <div class="cms-content">
+                                        <?php echo getOption('termsConditionContent'); ?>
+                                    </div>
                                     <!-- <div class="content-container">
 
                                         <h4 style="text-align: center;"><span style="word-spacing: normal; color: rgb(68, 68, 68);"><strong>This notice describes how Medical information about you may be used and disclosed and how you can get access to this information. Please review it carefully.</strong></span></h4>
@@ -4117,7 +4119,7 @@ $(document).ready(function() {
         
         // Find the summary and apply the correct classes to it.
         $accordion.find('summary').addClass('summary simplewys').prepend('<span class="toggle"></span>');
-        
+        $accordion.find('.summary').find('span').css('color','#fff');
         // Wrap the content inside the details with the correct classes.
         $accordion.children('ul, p,ol,strong,h1,h2,h3,h4,h5,h6,table,a').wrap('<div class="accordion-content content-container"></div>');
     });

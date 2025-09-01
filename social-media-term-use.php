@@ -3,13 +3,13 @@ include 'header.php'
 ?>
 
 <main>
-    <section class="become-client-bnner portal-opportunities-sec">
+    <section class="become-client-bnner portal-opportunities-sec" style="background-image: url('<?php echo getOptionImage('socialMediaTermsBannerImage') ; ?>');">
         <div class="container">
             <div class="row">
                 <div class="col-12">
                     <div class="become-bnner-text-area">
                         <h2 class="inner-sec-title">
-                            Social Media Terms of Use
+                            <?php echo getOption('socialMediaTermsBannerHeading') ; ?>
                         </h2>
                     </div>
                 </div>
@@ -29,7 +29,10 @@ include 'header.php'
                     </div>
                 </div> -->
                 <div class="col-12 col-lg-10 col-xl-8">
-                    <p>Information shared within any social media areas on the Internet that are associated with Telemate Healthcare or its affiliated companies (collectively “Telemate Healthcare”) are minimally reviewed by Telemate Healthcare. These areas are provided for you to share personal experiences and connect with other visitors. Neither Telemate Healthcare nor its affiliates shall be held liable for any recommendations made by users and visitors to our website or social media areas. If you are aware of a copyright violation, please contact <a class="maroon underline" href="mailto:support@telematehealth.com">support@telematehealth.com</a>. Note that Telemate Healthcare reserves the right to use any comments or images posted within any affiliated social media for marketing and other purposes. By using social media affiliated with Telemate Healthcare, you signify your agreement to the site Terms of Use.</p>
+                    <div class="cms-content">
+                        <?php echo getOption('socialMediaTermsContent') ?>
+                    </div>
+                    <!-- <p>Information shared within any social media areas on the Internet that are associated with Telemate Healthcare or its affiliated companies (collectively “Telemate Healthcare”) are minimally reviewed by Telemate Healthcare. These areas are provided for you to share personal experiences and connect with other visitors. Neither Telemate Healthcare nor its affiliates shall be held liable for any recommendations made by users and visitors to our website or social media areas. If you are aware of a copyright violation, please contact <a class="maroon underline" href="mailto:support@telematehealth.com">support@telematehealth.com</a>. Note that Telemate Healthcare reserves the right to use any comments or images posted within any affiliated social media for marketing and other purposes. By using social media affiliated with Telemate Healthcare, you signify your agreement to the site Terms of Use.</p>
 
                     <p>If you participate in social media on the Internet that is associated with Telemate Healthcare, you cannot:</p>
 
@@ -75,7 +78,7 @@ include 'header.php'
 
                     <p>Our pages on social media sites may contain links to other web sites, some of which are operated by Telemate Healthcare or its affiliates and others of which are operated by third parties. These links are provided as a convenience to you and as an additional avenue of access to the information contained therein. We have not necessarily reviewed all the information on those other web sites and are not responsible for the content of those or any other sites or any products or services that may be offered through those or any other web sites. Inclusion of links to other sites should not be viewed as an endorsement of the content of linked web sites. Different terms and conditions may apply to your use of any linked web sites.</p>
 
-                    <p><em>Last Updated 01.09.2017</em></p>
+                    <p><em>Last Updated 01.09.2017</em></p> -->
                 </div>
 
             </div>
@@ -86,3 +89,50 @@ include 'header.php'
 <?php
 include 'footer.php'
 ?>
+
+<script>
+    $(document).ready(function() {
+        // Select the content area where your dynamic content is loaded.
+        const $contentArea = $('.cms-content');
+
+        // Find all images that are floated (either left or right) within the content area.
+        $contentArea.find('img').each(function() {
+            const $img = $(this);
+            const floatStyle = $img.css('float');
+
+            // Check if the image has a float property.
+            if (floatStyle === 'left' || floatStyle === 'right') {
+                // Find the parent element that contains both the image and the surrounding text.
+                const $parent = $img.parent();
+
+                // Check if the parent is a paragraph (<p>) or another block element.
+                // This is a simple check to ensure we are targeting the right container.
+                if ($parent.is('p') || $parent.is('div')) {
+                    // Add a clearfix class to the parent.
+                    // You will need to define the .clearfix CSS class as shown below.
+                    $parent.addClass('clearfix');
+                }
+            }
+        });
+    });
+</script>
+<script>
+$(document).ready(function() {
+    // Find all the accordions generated by the TinyMCE editor.
+    $('.mce-accordion').each(function() {
+        const $accordion = $(this);
+        
+        // Apply the main accordion wrapper class.
+        $accordion.wrap('<div class="accordion-wrapper"></div>');
+        
+        // Add the 'details' class to the details element itself.
+        $accordion.addClass('details');
+        
+        // Find the summary and apply the correct classes to it.
+        $accordion.find('summary').addClass('summary simplewys').prepend('<span class="toggle"></span>');
+        $accordion.find('.summary').find('span').css('color','#fff');
+        // Wrap the content inside the details with the correct classes.
+        $accordion.children('ul, p,ol,strong,h1,h2,h3,h4,h5,h6,table,a').wrap('<div class="accordion-content content-container"></div>');
+    });
+});
+</script>
